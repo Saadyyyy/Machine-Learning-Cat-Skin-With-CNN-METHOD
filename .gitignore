@@ -1,0 +1,58 @@
+# OS
+.DS_Store
+
+# Python caches and artifacts
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg
+.installed.cfg
+
+# Virtual environments and local env files
+venv/
+.venv/
+env/
+nenv/
+.env
+.env.*
+.python-version
+
+# Tool caches
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Logs and coverage
+*.log
+logs/
+.coverage
+coverage.xml
+
+# Ultralytics/YOLO outputs and weights
+runs/
+yolov*.pt
+
+# Model artifacts
+models/*.keras
+models/*.h5
+models/*_history.json
+models/*_labels.json
+models/*_log.csv
+models/*confusion_matrix.csv
+
+# Datasets (large, optional to track)
+dataset/train/
+dataset/valid/
+dataset/test/
+CAT SKIN DISEASE/
